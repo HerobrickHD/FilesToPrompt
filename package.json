@@ -1,0 +1,40 @@
+{
+  "name": "files-to-prompt",
+  "displayName": "%ext.displayName%",
+  "description": "%ext.description%",
+  "version": "1.0.0",
+  "publisher": "HerobrickHD",
+  "license": "MIT",
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Other", "AI"],
+  "activationEvents": [],
+  "icon": "images/icon.png",
+  "keywords": ["prompt", "AI", "LLM", "ChatGPT", "Claude", "context", "code"],
+"main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "files-to-prompt.open", "title": "%command.open%" },
+      { "command": "files-to-prompt.settings", "title": "%command.settings%" }
+    ],
+    "menus": {
+      "editor/title": [
+        { "command": "files-to-prompt.open", "group": "navigation@10" }
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HerobrickHD/FilesToPrompt"
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p .",
+    "watch": "tsc -w -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/vscode": "^1.90.0",
+    "@vscode/vsce": "^3.0.0",
+    "typescript": "^5.4.0"
+  }
+}

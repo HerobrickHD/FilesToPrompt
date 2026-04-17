@@ -1,0 +1,6 @@
+{
+  "command.open": "FilesToPrompt",
+  "command.settings": "FilesToPrompt: Settings",
+  "ext.displayName": "FilesToPrompt",
+  "ext.description": "Select files from your workspace and generate structured prompts for ChatGPT, Claude, and other LLMs."
+}

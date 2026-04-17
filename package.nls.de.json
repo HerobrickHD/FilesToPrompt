@@ -1,0 +1,6 @@
+{
+  "command.open": "FilesToPrompt",
+  "command.settings": "FilesToPrompt: Einstellungen",
+  "ext.displayName": "FilesToPrompt",
+  "ext.description": "Wähle Dateien aus deinem Workspace und erstelle strukturierte Prompts für ChatGPT, Claude und andere LLMs."
+}
